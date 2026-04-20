@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magix Cinema - Streaming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo" onclick="closeListModal()">MAGIX <span style="color: #e50914;">CINEMA</span></div>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="openListModal('save')">SIMPAN</a></li>
+                <li><a href="#" onclick="openListModal('favorite')">FAVORITES</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="movie-info">
+            <div class="hero-meta">
+                <span class="rating">★ 8.5</span>
+                <span>2024 &bull; Horor &bull; 1h 45m</span>
+            </div>
+            <h1 id="main-title">PAMALI: TUMBAL</h1>
+            <p class="hero-desc">Berdasarkan kisah nyata dan mitos lokal. Sebuah pantangan yang dilanggar membawa malapetaka tak berkesudahan bagi satu keluarga. Mampukah mereka bertahan dari kutukan tersebut?</p>
+            <div class="hero-buttons">
+                <button class="btn-watch" onclick="playMovie('RXkzaoi1OeY', 'PAMALI: TUMBAL')">▶ WATCH</button>
+                <button class="btn-mylist" onclick="toggleHeroAction('RXkzaoi1OeY', 'save', this)">+ MY LIST</button>
+            </div>
+        </div>
+
+        <div class="player-container" id="player-container">
+            <button class="close-player" onmouseenter="closePlayer()">✖</button>
+            <iframe id="main-player" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <div class="categories">
+        <button class="category-btn" onmouseenter="filterMovies('Semua')">Semua</button>
+        <button class="category-btn" onmouseenter="filterMovies('Anime')">Anime</button>
+        <button class="category-btn" onmouseenter="filterMovies('Horor Comedy')">Horor Comedy</button>
+        <button class="category-btn" onmouseenter="filterMovies('Romance')">Romance</button>
+        <button class="category-btn" onmouseenter="filterMovies('Kartun')">Kartun</button>
+    </div>
+
+    <div class="carousel-wrapper" id="carousel-area">
+        <button class="scroll-btn left" onclick="scrollCarousel(-1)">&#10094;</button>
+        
+        <div class="movie-carousel" id="movie-carousel">
+            </div>
+
+        <button class="scroll-btn right" onclick="scrollCarousel(1)">&#10095;</button>
+    </div>
+
+    <div class="synopsis-section" id="synopsis-section">
+        <div class="synopsis-left">
+            <img id="synopsis-img" src="" alt="Poster Synopsis">
+        </div>
+        <div class="synopsis-right">
+            <h1 class="synopsis-title" id="synopsis-title-display">JUDUL FILM</h1>
+            <div class="synopsis-meta">
+                <span id="synopsis-rating" style="color: #f5c518; font-weight: bold;">★ 0.0</span>
+                <span id="synopsis-year" style="margin-left: 10px;">Film rilis tahun 2021</span>
+                <div class="meta-line"></div>
+            </div>
+            <p class="synopsis-text" id="synopsis-desc">
+                Sinopsis film akan muncul di sini...
+            </p>
+            <div class="synopsis-buttons">
+                <button class="btn-go" id="btn-go-movie">Go to movie</button>
+                <button class="btn-trailer" onclick="smoothScrollTo(0, 1000)">Watch trailer</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="list-modal" id="list-modal">
+        <div class="list-header">
+            <h2>FILM <span id="modal-title-type">TERSIMPAN</span></h2>
+            <button class="close-modal-btn" onclick="closeListModal()">✖</button>
+        </div>
+        <div class="list-grid" id="list-grid">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magix Cinema - Streaming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo" onclick="closeListModal()">MAGIX <span style="color: #e50914;">CINEMA</span></div>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="openListModal('save')">SIMPAN</a></li>
+                <li><a href="#" onclick="openListModal('favorite')">FAVORITES</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="movie-info">
+            <div class="hero-meta">
+                <span class="rating">★ 8.5</span>
+                <span>2024 &bull; Horor &bull; 1h 45m</span>
+            </div>
+            <h1 id="main-title">PAMALI: TUMBAL</h1>
+            <p class="hero-desc">Berdasarkan kisah nyata dan mitos lokal. Sebuah pantangan yang dilanggar membawa malapetaka tak berkesudahan bagi satu keluarga. Mampukah mereka bertahan dari kutukan tersebut?</p>
+            <div class="hero-buttons">
+                <button class="btn-watch" onclick="playMovie('RXkzaoi1OeY', 'PAMALI: TUMBAL')">▶ WATCH</button>
+                <button class="btn-mylist" onclick="toggleHeroAction('RXkzaoi1OeY', 'save', this)">+ MY LIST</button>
+            </div>
+        </div>
+
+        <div class="player-container" id="player-container">
+            <button class="close-player" onmouseenter="closePlayer()">✖</button>
+            <iframe id="main-player" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <div class="categories">
+        <button class="category-btn" onmouseenter="filterMovies('Semua')">Semua</button>
+        <button class="category-btn" onmouseenter="filterMovies('Anime')">Anime</button>
+        <button class="category-btn" onmouseenter="filterMovies('Horor Comedy')">Horor Comedy</button>
+        <button class="category-btn" onmouseenter="filterMovies('Romance')">Romance</button>
+        <button class="category-btn" onmouseenter="filterMovies('Kartun')">Kartun</button>
+    </div>
+
+    <div class="carousel-wrapper" id="carousel-area">
+        <button class="scroll-btn left" onclick="scrollCarousel(-1)">&#10094;</button>
+        
+        <div class="movie-carousel" id="movie-carousel">
+            </div>
+
+        <button class="scroll-btn right" onclick="scrollCarousel(1)">&#10095;</button>
+    </div>
+
+    <div class="synopsis-section" id="synopsis-section">
+        <div class="synopsis-left">
+            <img id="synopsis-img" src="" alt="Poster Synopsis">
+        </div>
+        <div class="synopsis-right">
+            <h1 class="synopsis-title" id="synopsis-title-display">JUDUL FILM</h1>
+            <div class="synopsis-meta">
+                <span id="synopsis-rating" style="color: #f5c518; font-weight: bold;">★ 0.0</span>
+                <span id="synopsis-year" style="margin-left: 10px;">Film rilis tahun 2021</span>
+                <div class="meta-line"></div>
+            </div>
+            <p class="synopsis-text" id="synopsis-desc">
+                Sinopsis film akan muncul di sini...
+            </p>
+            <div class="synopsis-buttons">
+                <button class="btn-go" id="btn-go-movie">Go to movie</button>
+                <button class="btn-trailer" onclick="smoothScrollTo(0, 1000)">Watch trailer</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="list-modal" id="list-modal">
+        <div class="list-header">
+            <h2>FILM <span id="modal-title-type">TERSIMPAN</span></h2>
+            <button class="close-modal-btn" onclick="closeListModal()">✖</button>
+        </div>
+        <div class="list-grid" id="list-grid">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
